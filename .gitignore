@@ -1,0 +1,55 @@
+# Environment variables
+.env.local
+.env
+.env.*.local
+.env.production.local
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+coverage/
+.nyc_output/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# AWS credentials (never commit)
+.aws/credentials
+.aws/config
+
+# Vercel
+.vercel/
+
+# Logs
+logs/
+*.log
+
+# Recordings and media files
+recordings/
+archives/
+*.mp4
+*.avi
