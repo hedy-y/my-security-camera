@@ -67,7 +67,7 @@ const S3Helper = {
         if (err) {
           reject(`List error: ${err}`);
         } else {
-          const files = data.Contents.map(item => ({
+          const files = (data.Contents || []).map(item => ({
             key: item.Key,
             size: item.Size,
             lastModified: item.LastModified

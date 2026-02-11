@@ -17,8 +17,8 @@ COPY create-iam-user.js ./
 COPY s3-helper.js ./
 COPY apply-bucket-policy.js ./
 
-# Copy environment file (will be overridden by Vercel/Docker environment)
-COPY .env.local .env.local
+# Note: DO NOT copy .env.local - it contains secrets
+# Environment variables should be set at runtime
 
 # Expose port
 EXPOSE 3000
